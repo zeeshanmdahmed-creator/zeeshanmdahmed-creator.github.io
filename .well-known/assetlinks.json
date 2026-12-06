@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.zeeshan.ptemastery",
+        "sha256_cert_fingerprints": ["70:D3:C5:12:04:F1:E8:5F:37:17:CE:21:5D:AB:41:00:1D:03:87:58:4C:85:DE:49:15:4F:A9:68:81:44:D6:DC"]
+      }
+    }]
